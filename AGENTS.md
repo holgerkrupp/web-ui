@@ -70,3 +70,7 @@ Respect any explicit, narrower project requirement that applies to the task. Do 
 - Never hide limitations, invent verification results, or compromise essential user-data protection.
 
 **Guiding principle: Good enough, reliable, understandable, and shipped is usually better than theoretically perfect but excessively complex.**
+
+## Platform development documentation
+
+Before changing user-facing behavior, a platform target, or an integration, use the [platform development guide](docs/README.md). Keep checked-in target settings and more specific product guidance authoritative. Update the linked validation or integration document when the change affects it.
